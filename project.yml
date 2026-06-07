@@ -1,0 +1,18 @@
+name: Exerciser
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    macOS: "14.0"
+settings:
+  MARKETING_VERSION: "1.0"
+  CURRENT_PROJECT_VERSION: "1"
+targets:
+  Exerciser:
+    type: application
+    platform: macOS
+    sources:
+      - Exerciser
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.exerciser
+      INFOPLIST_FILE: Exerciser/Info.plist
+      CODE_SIGN_STYLE: Automatic
